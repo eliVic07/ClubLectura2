@@ -1,0 +1,3 @@
+# linda de lectura 2026
+
+1. Cien años de soledad- Gabriel Garcia Marquez
